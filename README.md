@@ -1,6 +1,6 @@
 # Expense Tracker
 
-Production-ready full-stack Expense Tracker built with React, Spring Boot, Spring Security, JWT, PostreSQL, Docker, and REST APIs featuring secure authentication, budgeting, expense analytics, notifications, reports, and role-based access control.
+Production-ready full-stack Expense Tracker built with React, Spring Boot, Spring Security, JWT, PostgreSQL, Docker, and REST APIs featuring secure authentication, budgeting, expense analytics, notifications, reports, and role-based access control.
 
 ## Features
 
