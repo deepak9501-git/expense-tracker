@@ -1,6 +1,6 @@
 # Expense Tracker
 
-Full-stack expense tracker: **Spring Boot** (Java 11) REST API + **React** (Vite) UI.
+Production-ready full-stack Expense Tracker built with React, Spring Boot, Spring Security, JWT, PostreSQL, Docker, and REST APIs featuring secure authentication, budgeting, expense analytics, notifications, reports, and role-based access control.
 
 ## Features
 
