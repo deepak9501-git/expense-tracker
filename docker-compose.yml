@@ -1,0 +1,26 @@
+# PostgreSQL for the expense-tracker backend (prod profile).
+# Usage:
+#   docker compose up -d
+#   cd backend && mvn spring-boot:run -Dspring-boot.run.profiles=prod
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: expense-tracker-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-expensetracker}
+      POSTGRES_USER: ${DB_USERNAME:-expense}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-expense123}
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USERNAME:-expense} -d ${DB_NAME:-expensetracker}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:

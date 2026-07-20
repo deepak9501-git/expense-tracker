@@ -1,0 +1,14 @@
+# Production / persistent data: PostgreSQL.
+# Start DB: docker compose up -d   (from project root)
+# Run API:  SPRING_PROFILES_ACTIVE=prod mvn spring-boot:run
+
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:expensetracker}
+    driver-class-name: org.postgresql.Driver
+    username: ${DB_USERNAME:expense}
+    password: ${DB_PASSWORD:expense123}
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
